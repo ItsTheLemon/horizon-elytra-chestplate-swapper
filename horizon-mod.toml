@@ -1,0 +1,38 @@
+id = "elytra_chestplate_swapper"
+name = "Elytra Chestplate Swapper"
+version = "2.1.0"
+authors = ["Saphjyr (original)", "ItsTheLemon (Horizon port)"]
+license = "CC0-1.0"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+namespaces = ["ecs"]
+description = "Swap between your elytra and chestplate with one key. Unofficial Horizon port of Elytra Chestplate Swapper by Saphjyr, https://github.com/Saphjyr/ElytraChestplateSwapper2."
+credits = "Original mod: Elytra Chestplate Swapper by Saphjyr, https://modrinth.com/mod/elytra-chestplate-swapper"
+homepage = "https://github.com/ItsTheLemon/horizon-elytra-chestplate-swapper"
+
+[native]
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
+
+# InventoryUtils.sendSwapPackets: client.gameMode.handleContainerInput(InventoryMenu.CONTAINER_ID, ...)
+# is Game::click_inventory_slot, private to the native client session module.
+[[native.module]]
+id = "inventory_utils"
+file = "crates/horizon-client/src/game/modding/native_client_session.rs"
+name = "ecs_inventory_utils"
+source = "src/native/inventory_utils.rs"
+
+# The swap runs inside KeyboardHandler.keyPress (KeyboardMixin HEAD, SwapKeyBinding.setDown): Horizon's
+# key_input hears the key (the input_key hook decides the slot) and sends the clicks before it returns.
+[[native.mixin]]
+id = "keyboard_mixin"
+target = "horizon_client::game::native_key_mappings::Game<'_>::key_input"
+kind = "AFTER_CALL"
+selector = "self.native_input_key"
+ordinal = 0
+require = 1
+result = "()"
+helper = "src/mixin/keyboard_mixin.rs"
+bindings = [{ name = "game", ty = "&mut Game<'_>", value = "&mut *self" }]
