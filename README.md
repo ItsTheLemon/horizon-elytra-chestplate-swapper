@@ -14,6 +14,7 @@ A port of the Fabric mod [Elytra Chestplate Swapper](https://modrinth.com/mod/el
 
 | Minecraft | Made for | Release | File |
 | --- | --- | --- | --- |
+| **26.4.1** | Horizon Nightly 2026-12-25 (`0342a42`) | [2.1.0-h1](https://github.com/ItsTheLemon/horizon-elytra-chestplate-swapper/releases/tag/v2.1.0-h1) | [elytra_chestplate_swapper-2.1.0-h1.hmod](https://github.com/ItsTheLemon/horizon-elytra-chestplate-swapper/releases/download/v2.1.0-h1/elytra_chestplate_swapper-2.1.0-h1.hmod) |
 | **26.4.1** | Horizon Nightly 2026-12-24 (`ee172b7`) | [2.1.0](https://github.com/ItsTheLemon/horizon-elytra-chestplate-swapper/releases/tag/v2.1.0) | [elytra_chestplate_swapper-2.1.0.hmod](https://github.com/ItsTheLemon/horizon-elytra-chestplate-swapper/releases/download/v2.1.0/elytra_chestplate_swapper-2.1.0.hmod) |
 | **26.3** | Horizon Nightly 2026-12-20 (`c666da0`) | [2.1.0-26.3](https://github.com/ItsTheLemon/horizon-elytra-chestplate-swapper/releases/tag/v2.1.0-26.3) | [elytra_chestplate_swapper-2.1.0-26.3.hmod](https://github.com/ItsTheLemon/horizon-elytra-chestplate-swapper/releases/download/v2.1.0-26.3/elytra_chestplate_swapper-2.1.0-26.3.hmod) |
 
