@@ -8,7 +8,7 @@ A port of the Fabric mod [Elytra Chestplate Swapper](https://modrinth.com/mod/el
 
 **This is a 1:1 port, not a lookalike.** It is translated from the original mod's own source code, not a new mod inspired by it. The goal is that you get the same mod people play on Fabric: the same features, the same screens and the same settings. Anything that still differs is listed under [Differences from the Fabric mod](#differences-from-the-fabric-mod).
 
-![Elytra on after one press](screenshots/elytra.jpg)
+![One key swaps chestplate and elytra](screenshots/swap.gif)
 
 ## Download
 
@@ -49,8 +49,11 @@ This mod does the whole change with one key. Press it before you jump and the el
 
 Taken in game with this port, on Minecraft 26.4.1.
 
-![And back to the chestplate](screenshots/chestplate.jpg)
-*And back to the chestplate*
+![Chestplate on](screenshots/chestplate.jpg)
+*Chestplate on*
+
+![One press later: elytra on](screenshots/elytra.jpg)
+*One press later: elytra on*
 
 ![It works in the inventory too](screenshots/before.jpg)
 *It works in the inventory too*
